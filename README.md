@@ -59,7 +59,15 @@ Este documento resume los pasos para desplegar una aplicación **Laravel** en un
 > - [09:11](https://youtu.be/dpJDV25tptw?t=551) - Configurar versión de Composer  
 > - [09:50](https://youtu.be/dpJDV25tptw?t=590) - Instalar dependencias y configurar proyecto  
 > - [10:42](https://youtu.be/dpJDV25tptw?t=642) - Crear enlace simbólico de la carpeta `public`  
-> - [11:17](https://youtu.be/dpJDV25tptw?t=677) - Crear y configurar base de datos  
+> - [11:17](https://youtu.be/dpJDV25tptw?t=677) - Crear y configurar base de datos
+
+6. **Desplegar build: (sólo starter kit Laravel+React)**
+    - Crear y configurar `.env.production` principalmente en: APP_HOST, "https" en APP_URL, VITE_FACEBOOK_APP_ID y VITE_INSTAGRAM_APP_ID
+    - Generar build del frontend con vite: `npm run build`
+    - En Hostinger, dentro del tablero, ingresar a "Vista general".
+    - Presionar en "Administrador de archivos".
+    - Ingresar a la carpeta "public".
+    - Presionar en el botón de flecha arriba para subir la carpeta "build" que se generó en "public".
 
 ## 📔 Comandos útiles
 
